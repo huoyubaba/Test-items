@@ -46,7 +46,7 @@ git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
 # git clone --depth=1 https://github.com/chenmozhijin/turboacc.git package/turboacc
 
 # SQM 流量管理
-git clone --depth=1 https://github.com/tohojo/sqm-scripts.git package/sqm-scripts
+# git clone --depth=1 https://github.com/tohojo/sqm-scripts.git package/sqm-scripts
 
 # 应用 管理
 # git clone -b master --depth=1 https://github.com/destan19/OpenAppFilter package/OpenAppFilter
