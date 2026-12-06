@@ -34,6 +34,7 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-usb3disable \
   luci-app-usb-printer \
   luci-app-qosmate \
+  luci-app-turboacc \
   luci-theme-argon
 git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
   luci-app-oaf open-app-filter oaf
