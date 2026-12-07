@@ -33,7 +33,7 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-vlmcsd vlmcsd \
   luci-app-usb3disable \
   luci-app-usb-printer \
-  luci-app-turboacc \
+  luci-app-qosmate \
   luci-theme-argon
 git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
   luci-app-oaf open-app-filter oaf
@@ -42,7 +42,7 @@ git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
 # git_sparse_clone main https://github.com/kiddin9/kwrt-packages luci-theme-argon
 
 # turboacc管理
-git clone --depth=1 https://github.com/chenmozhijin/turboacc.git package/turboacc
+# git clone --depth=1 https://github.com/chenmozhijin/turboacc.git package/turboacc
 
 # SQM 流量管理
 # git clone --depth=1 https://github.com/tohojo/sqm-scripts.git package/sqm-scripts
