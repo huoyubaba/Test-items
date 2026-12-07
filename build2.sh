@@ -14,7 +14,7 @@
 sed -i 's/192.168.1.1/10.1.10.1/g' package/base-files/files/bin/config_generate
 
 # 开机自动开启 WiFi
-sed -i 's/disabled=1/disabled=0/g' package/kernel/mac80211/files/lib/wifi/mac80211.sh
+sed -i "s/disabled='1'/disabled='0'/g" package/kernel/mac80211/files/lib/wifi/mac80211.sh
 
 # 修改 WiFi 名称
 sed -i "s/ssid='OpenWrt'/ssid='CeleStial'/g" package/kernel/mac80211/files/lib/wifi/mac80211.sh
