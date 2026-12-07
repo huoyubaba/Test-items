@@ -33,6 +33,7 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-vlmcsd vlmcsd \
   luci-app-usb3disable \
   luci-app-usb-printer \
+  luci-app-qosmate qosmate \
   luci-theme-argon
 git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
   luci-app-oaf open-app-filter oaf
@@ -43,8 +44,8 @@ git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
 # turboacc管理
 # git clone --depth=1 https://github.com/chenmozhijin/turboacc.git package/turboacc
 
-git clone https://github.com/hudra0/qosmate package/qosmate
-git clone https://github.com/hudra0/luci-app-qosmate package/luci-app-qosmate
+# git clone https://github.com/hudra0/qosmate package/qosmate
+# git clone https://github.com/hudra0/luci-app-qosmate package/luci-app-qosmate
 
 
 # SQM 流量管理
