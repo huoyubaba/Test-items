@@ -22,9 +22,6 @@ sed -i 's/ssid=OpenWrt/ssid=BlueFire/g' package/kernel/mac80211/files/lib/wifi/m
 # 修改主机名
 sed -i 's/OpenWrt/CeleStial/g' package/base-files/files/bin/config_generate
 
-# 添加 helloworld 源（passwall/ssr++ 依赖）
-echo 'src-git helloworld https://github.com/fw876/helloworld' >> feeds.conf.default
-
 # 固件文件名自动加日期
 sed -i 's/IMG_PREFIX:=$(VERSION_DIST_SANITIZED)/IMG_PREFIX:=$(shell TZ=UTC-8 date "+%Y%m%d")-$(VERSION_DIST_SANITIZED)/g' include/image.mk
 
