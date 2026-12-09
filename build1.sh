@@ -48,9 +48,9 @@ git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
 
 
 # 流量管理
-git_sparse_clone 1.9.0 https://github.com/hudra0/luci-app-qosmate \
+git_sparse_clone v1.9.0 https://github.com/hudra0/luci-app-qosmate \
   luci-app-qosmate
-git_sparse_clone 1.9.0 https://github.com/hudra0/qosmate \
+git_sparse_clone v1.9.0 https://github.com/hudra0/qosmate \
   qosmate
 
 # 应用 管理
