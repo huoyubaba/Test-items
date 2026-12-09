@@ -43,15 +43,9 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
 git_sparse_clone oaf-6.1 https://github.com/huoyubaba/OpenAppFilter \
   luci-app-oaf open-app-filter oaf
 
-# git clone https://github.com/hudra0/qosmate package/qosmate
-# git clone https://github.com/hudra0/luci-app-qosmate package/luci-app-qosmate
-
-
 # 流量管理
-git_sparse_clone v1.9.0 https://github.com/hudra0/luci-app-qosmate \
-  luci-app-qosmate
-git_sparse_clone v1.9.0 https://github.com/hudra0/qosmate \
-  qosmate
+git clone https://github.com/hudra0/qosmate package/qosmate
+git clone https://github.com/hudra0/luci-app-qosmate package/luci-app-qosmate
 
 # 应用 管理
-# git clone -b master --depth=1 https://github.com/destan19/OpenAppFilter package/OpenAppFilter
+
