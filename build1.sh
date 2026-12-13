@@ -3,8 +3,8 @@
 sed -i 's|/bin/login|/bin/login -f root|g' feeds/packages/utils/ttyd/config
 # 移除要替换的包（防止冲突）
 rm -rf feeds/luci/themes/luci-theme-argon
-rm -rf feeds/packages/net/{vsftpd,vlmcsd}
-rm -rf feeds/luci/applications/{luci-app-vsftpd,luci-app-vlmcsd,luci-app-arpbind,luci-app-turboacc,luci-app-oaf}
+rm -rf feeds/packages/net/{vsftpd}
+rm -rf feeds/luci/applications/{luci-app-vsftpd,luci-app-arpbind,luci-app-turboacc,luci-app-oaf}
 # 移除冲突插件，防止编译失败
 rm -rf feeds/packages/net/{xray-core,v2ray-core,v2ray-geodata,sing-box}
 rm -rf feeds/luci/applications/luci-app-openclash
@@ -31,8 +31,6 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-ramfree \
   luci-app-accesscontrol-plus \
   luci-app-vsftpd vsftpd \
-  luci-app-vlmcsd vlmcsd \
-  luci-app-usb3disable \
   luci-app-usb-printer \
   luci-theme-argon
 
