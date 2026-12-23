@@ -33,6 +33,7 @@ git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-accesscontrol-plus \
   luci-app-vsftpd vsftpd \
   luci-app-usb-printer \
+  luci-app-cpu-status \
   luci-theme-argon
 
 
