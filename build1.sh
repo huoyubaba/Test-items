@@ -28,6 +28,7 @@ git clone https://github.com/fullcone-nat-nftables/nft-fullcone.git package/nft-
 # 集合插件（kiddin9）
 git_sparse_clone main https://github.com/kiddin9/op-packages \
   luci-app-arpbind \
+  luci-app-ddns \
   luci-app-ramfree \
   luci-app-accesscontrol-plus \
   luci-app-vsftpd vsftpd \
